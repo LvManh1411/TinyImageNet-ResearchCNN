@@ -1,0 +1,5 @@
+{
+  "model": "/content/drive/MyDrive/TinyImageNet_Colab/results/selected_model.pt",
+  "experiment": "Q2_R3_Aug_WD5e4",
+  "score_type": "softmax; not calibrated"
+}

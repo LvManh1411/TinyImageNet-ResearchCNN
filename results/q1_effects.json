@@ -1,0 +1,7 @@
+{
+  "factor_A": "depth",
+  "factor_B": "residual",
+  "effect_A_pp": -0.41499999999999915,
+  "effect_B_pp": 3.085000000000001,
+  "interaction_pp": 3.469999999999999
+}

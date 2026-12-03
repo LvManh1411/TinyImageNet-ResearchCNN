@@ -1,0 +1,25 @@
+# Python cache & môi trường
+__pycache__/
+*.py[cod]
+*$py.class
+.ipynb_checkpoints/
+.env
+venv/
+
+# Dữ liệu gốc dung lượng lớn (tải qua Notebook 01)
+data/tiny-imagenet-200.zip
+data/tiny-imagenet-200/
+
+# Các file trọng số mô hình nặng (tự động sinh ra khi train hoặc lưu trên Google Drive/HuggingFace)
+*.pt
+*.pth
+runs/*/best.pt
+runs/*/last.pt
+results/selected_model.pt
+
+# Thư mục chạy thử nghiệm kiểm tra lỗi code
+smoke_test/
+
+# File hệ thống
+.DS_Store
+Thumbs.db

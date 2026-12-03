@@ -1,0 +1,5 @@
+name,depth,residual,augmentation,weight_decay,completed_epochs,target_epochs,complete,best_epoch,train_accuracy,val_accuracy,val_loss,gap,parameters
+Q1_Shallow_Plain,shallow,False,False,0.0,30,30,True,17,0.5178222222222222,0.3762,2.6872064790725707,0.1416222222222222,290624
+Q1_Shallow_Residual,shallow,True,False,0.0,30,30,True,18,0.5647222222222222,0.3897,2.6806276084899903,0.17502222222222225,290624
+Q1_Deep_Plain,deep,False,False,0.0,30,30,True,22,0.5536111111111112,0.3547,2.866853078079224,0.19891111111111115,509024
+Q1_Deep_Residual,deep,True,False,0.0,30,30,True,16,0.5991555555555556,0.4029,2.606359939002991,0.19625555555555557,509024

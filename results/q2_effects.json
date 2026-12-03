@@ -1,0 +1,7 @@
+{
+  "factor_A": "augmentation",
+  "factor_B": "weight_decay",
+  "effect_A_pp": 5.345000000000006,
+  "effect_B_pp": 0.17499999999999716,
+  "interaction_pp": 0.6700000000000017
+}

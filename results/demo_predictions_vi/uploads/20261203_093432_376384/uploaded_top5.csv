@@ -1,0 +1,6 @@
+﻿image,rank,class_index,wnid,label,label_en,group,score
+test_44.JPEG,1,68,n02802426,Bóng rổ,basketball,"Thể thao, giải trí",0.48040246963500977
+test_44.JPEG,2,163,n04456115,Đuốc,torch,"Đồ dùng, thiết bị",0.1915399432182312
+test_44.JPEG,3,112,n03617480,Áo kimono,kimono,"Trang phục, phụ kiện",0.07086075842380524
+test_44.JPEG,4,171,n04540053,Bóng chuyền,volleyball,"Thể thao, giải trí",0.045395102351903915
+test_44.JPEG,5,138,n04023962,Bao đấm bốc,"punching bag, punch bag, punching ball, punchball","Thể thao, giải trí",0.027103474363684654

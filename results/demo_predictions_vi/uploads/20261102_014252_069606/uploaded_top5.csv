@@ -1,0 +1,6 @@
+﻿image,rank,class_index,wnid,label,label_en,group,score
+test_4.JPEG,1,22,n02058221,Chim hải âu lớn,"albatross, mollymawk",Động vật,0.9094178676605225
+test_4.JPEG,2,11,n01855672,Ngỗng,goose,Động vật,0.08304152637720108
+test_4.JPEG,3,27,n02099712,Chó Labrador Retriever,Labrador retriever,Động vật,0.003925473429262638
+test_4.JPEG,4,21,n02056570,Chim cánh cụt vua,"king penguin, Aptenodytes patagonica",Động vật,0.0022318114060908556
+test_4.JPEG,5,26,n02099601,Chó Golden Retriever,golden retriever,Động vật,0.0006797428359277546

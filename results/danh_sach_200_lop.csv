@@ -1,0 +1,201 @@
+﻿STT,Ma_lop,Ten_tieng_Anh
+1,n01443537,"goldfish, Carassius auratus"
+2,n01629819,"European fire salamander, Salamandra salamandra"
+3,n01641577,"bullfrog, Rana catesbeiana"
+4,n01644900,"tailed frog, bell toad, ribbed toad, tailed toad, Ascaphus trui"
+5,n01698640,"American alligator, Alligator mississipiensis"
+6,n01742172,"boa constrictor, Constrictor constrictor"
+7,n01768244,trilobite
+8,n01770393,scorpion
+9,n01774384,"black widow, Latrodectus mactans"
+10,n01774750,tarantula
+11,n01784675,centipede
+12,n01855672,goose
+13,n01882714,"koala, koala bear, kangaroo bear, native bear, Phascolarctos cinereus"
+14,n01910747,jellyfish
+15,n01917289,brain coral
+16,n01944390,snail
+17,n01945685,slug
+18,n01950731,"sea slug, nudibranch"
+19,n01983481,"American lobster, Northern lobster, Maine lobster, Homarus americanus"
+20,n01984695,"spiny lobster, langouste, rock lobster, crawfish, crayfish, sea crawfish"
+21,n02002724,"black stork, Ciconia nigra"
+22,n02056570,"king penguin, Aptenodytes patagonica"
+23,n02058221,"albatross, mollymawk"
+24,n02074367,"dugong, Dugong dugon"
+25,n02085620,Chihuahua
+26,n02094433,Yorkshire terrier
+27,n02099601,golden retriever
+28,n02099712,Labrador retriever
+29,n02106662,"German shepherd, German shepherd dog, German police dog, alsatian"
+30,n02113799,standard poodle
+31,n02123045,"tabby, tabby cat"
+32,n02123394,Persian cat
+33,n02124075,Egyptian cat
+34,n02125311,"cougar, puma, catamount, mountain lion, painter, panther, Felis concolor"
+35,n02129165,"lion, king of beasts, Panthera leo"
+36,n02132136,"brown bear, bruin, Ursus arctos"
+37,n02165456,"ladybug, ladybeetle, lady beetle, ladybird, ladybird beetle"
+38,n02190166,fly
+39,n02206856,bee
+40,n02226429,"grasshopper, hopper"
+41,n02231487,"walking stick, walkingstick, stick insect"
+42,n02233338,"cockroach, roach"
+43,n02236044,"mantis, mantid"
+44,n02268443,"dragonfly, darning needle, devil's darning needle, sewing needle, snake feeder, snake doctor, mosquito hawk, skeeter hawk"
+45,n02279972,"monarch, monarch butterfly, milkweed butterfly, Danaus plexippus"
+46,n02281406,"sulphur butterfly, sulfur butterfly"
+47,n02321529,"sea cucumber, holothurian"
+48,n02364673,"guinea pig, Cavia cobaya"
+49,n02395406,"hog, pig, grunter, squealer, Sus scrofa"
+50,n02403003,ox
+51,n02410509,bison
+52,n02415577,"bighorn, bighorn sheep, cimarron, Rocky Mountain bighorn, Rocky Mountain sheep, Ovis canadensis"
+53,n02423022,gazelle
+54,n02437312,"Arabian camel, dromedary, Camelus dromedarius"
+55,n02480495,"orangutan, orang, orangutang, Pongo pygmaeus"
+56,n02481823,"chimpanzee, chimp, Pan troglodytes"
+57,n02486410,baboon
+58,n02504458,"African elephant, Loxodonta africana"
+59,n02509815,"lesser panda, red panda, panda, bear cat, cat bear, Ailurus fulgens"
+60,n02666196,abacus
+61,n02669723,"academic gown, academic robe, judge's robe"
+62,n02699494,altar
+63,n02730930,apron
+64,n02769748,"backpack, back pack, knapsack, packsack, rucksack, haversack"
+65,n02788148,"bannister, banister, balustrade, balusters, handrail"
+66,n02791270,barbershop
+67,n02793495,barn
+68,n02795169,"barrel, cask"
+69,n02802426,basketball
+70,n02808440,"bathtub, bathing tub, bath, tub"
+71,n02814533,"beach wagon, station wagon, wagon, estate car, beach waggon, station waggon, waggon"
+72,n02814860,"beacon, lighthouse, beacon light, pharos"
+73,n02815834,beaker
+74,n02823428,beer bottle
+75,n02837789,"bikini, two-piece"
+76,n02841315,"binoculars, field glasses, opera glasses"
+77,n02843684,birdhouse
+78,n02883205,"bow tie, bow-tie, bowtie"
+79,n02892201,"brass, memorial tablet, plaque"
+80,n02906734,broom
+81,n02909870,"bucket, pail"
+82,n02917067,"bullet train, bullet"
+83,n02927161,"butcher shop, meat market"
+84,n02948072,"candle, taper, wax light"
+85,n02950826,cannon
+86,n02963159,cardigan
+87,n02977058,"cash machine, cash dispenser, automated teller machine, automatic teller machine, automated teller, automatic teller, ATM"
+88,n02988304,CD player
+89,n02999410,chain
+90,n03014705,chest
+91,n03026506,Christmas stocking
+92,n03042490,cliff dwelling
+93,n03085013,"computer keyboard, keypad"
+94,n03089624,"confectionery, confectionary, candy store"
+95,n03100240,convertible
+96,n03126707,crane
+97,n03160309,"dam, dike, dyke"
+98,n03179701,desk
+99,n03201208,"dining table, board"
+100,n03250847,drumstick
+101,n03255030,dumbbell
+102,n03355925,"flagpole, flagstaff"
+103,n03388043,fountain
+104,n03393912,freight car
+105,n03400231,"frying pan, frypan, skillet"
+106,n03404251,fur coat
+107,n03424325,"gasmask, respirator, gas helmet"
+108,n03444034,go-kart
+109,n03447447,gondola
+110,n03544143,hourglass
+111,n03584254,iPod
+112,n03599486,"jinrikisha, ricksha, rickshaw"
+113,n03617480,kimono
+114,n03637318,"lampshade, lamp shade"
+115,n03649909,"lawn mower, mower"
+116,n03662601,lifeboat
+117,n03670208,"limousine, limo"
+118,n03706229,magnetic compass
+119,n03733131,maypole
+120,n03763968,military uniform
+121,n03770439,"miniskirt, mini"
+122,n03796401,moving van
+123,n03804744,nail
+124,n03814639,neck brace
+125,n03837869,obelisk
+126,n03838899,"oboe, hautboy, hautbois"
+127,n03854065,"organ, pipe organ"
+128,n03891332,parking meter
+129,n03902125,"pay-phone, pay-station"
+130,n03930313,"picket fence, paling"
+131,n03937543,pill bottle
+132,n03970156,"plunger, plumber's helper"
+133,n03976657,pole
+134,n03977966,"police van, police wagon, paddy wagon, patrol wagon, wagon, black Maria"
+135,n03980874,poncho
+136,n03983396,"pop bottle, soda bottle"
+137,n03992509,potter's wheel
+138,n04008634,"projectile, missile"
+139,n04023962,"punching bag, punch bag, punching ball, punchball"
+140,n04067472,reel
+141,n04070727,"refrigerator, icebox"
+142,n04074963,"remote control, remote"
+143,n04099969,"rocking chair, rocker"
+144,n04118538,rugby ball
+145,n04133789,sandal
+146,n04146614,school bus
+147,n04149813,scoreboard
+148,n04179913,sewing machine
+149,n04251144,snorkel
+150,n04254777,sock
+151,n04259630,sombrero
+152,n04265275,space heater
+153,n04275548,"spider web, spider's web"
+154,n04285008,"sports car, sport car"
+155,n04311004,steel arch bridge
+156,n04328186,"stopwatch, stop watch"
+157,n04356056,"sunglasses, dark glasses, shades"
+158,n04366367,suspension bridge
+159,n04371430,"swimming trunks, bathing trunks"
+160,n04376876,syringe
+161,n04398044,teapot
+162,n04399382,"teddy, teddy bear"
+163,n04417672,"thatch, thatched roof"
+164,n04456115,torch
+165,n04465501,tractor
+166,n04486054,triumphal arch
+167,n04487081,"trolleybus, trolley coach, trackless trolley"
+168,n04501370,turnstile
+169,n04507155,umbrella
+170,n04532106,vestment
+171,n04532670,viaduct
+172,n04540053,volleyball
+173,n04560804,water jug
+174,n04562935,water tower
+175,n04596742,wok
+176,n04597913,wooden spoon
+177,n06596364,comic book
+178,n07579787,plate
+179,n07583066,guacamole
+180,n07614500,"ice cream, icecream"
+181,n07615774,"ice lolly, lolly, lollipop, popsicle"
+182,n07695742,pretzel
+183,n07711569,mashed potato
+184,n07715103,cauliflower
+185,n07720875,bell pepper
+186,n07734744,mushroom
+187,n07747607,orange
+188,n07749582,lemon
+189,n07753592,banana
+190,n07768694,pomegranate
+191,n07871810,"meat loaf, meatloaf"
+192,n07873807,"pizza, pizza pie"
+193,n07875152,potpie
+194,n07920052,espresso
+195,n09193705,alp
+196,n09246464,"cliff, drop, drop-off"
+197,n09256479,coral reef
+198,n09332890,"lakeside, lakeshore"
+199,n09428293,"seashore, coast, seacoast, sea-coast"
+200,n12267677,acorn

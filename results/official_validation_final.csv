@@ -1,0 +1,2 @@
+experiment,best_epoch,top1_accuracy,top5_accuracy,macro_f1,loss,images
+Q2_R3_Aug_WD5e4,29,0.4697,0.733,0.4630690996859791,2.2627906452178954,10000
