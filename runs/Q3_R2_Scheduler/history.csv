@@ -1,0 +1,2 @@
+epoch,online_train_loss,online_train_accuracy,train_loss,train_accuracy,val_loss,val_accuracy,gap,learning_rate,seconds,early_stop_triggered
+1,4.4908876207987465,0.07251111111111111,4.010157312774658,0.1264222222222222,4.071858782196045,0.1196,0.006822222222222216,0.001,152.10068368911743,False

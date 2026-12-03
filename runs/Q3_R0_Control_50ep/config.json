@@ -1,0 +1,18 @@
+{
+  "epochs": 50,
+  "batch_size": 32,
+  "learning_rate": 0.001,
+  "base_channels": 24,
+  "seed": 42,
+  "workers": 2,
+  "name": "Q3_R0_Control_50ep",
+  "use_early_stopping": false,
+  "use_scheduler": false,
+  "dropout_p": 0.0,
+  "depth": "deep",
+  "residual": true,
+  "augmentation": true,
+  "weight_decay": 0.0005,
+  "version": "colab_v1",
+  "split_hash": "2fd4298a21d2f58f8fd309d2b02ca28ee0e2d486eadc2d6269afd15c7cfdae91"
+}

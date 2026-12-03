@@ -1,0 +1,4 @@
+hieu_ung,so_seed,tung_seed,trung_binh,do_lech_chuan
+Residual ở mạng sâu (Deep_Residual - Deep_Plain),3,"+4.82, +5.44, +5.08",5.11,0.31
+Augmentation (R1 - R0),3,"+5.01, +5.73, +5.30",5.35,0.36
+Weight decay khi có Aug (R3 - R1),3,"+0.51, +0.08, +0.29",0.29,0.22

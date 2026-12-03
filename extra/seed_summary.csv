@@ -1,0 +1,8 @@
+config,so_seed,val_best_tb,val_best_std,val_e30_tb,val_e30_std
+Q1_Deep_Plain,3,35.09,0.49,33.05,0.86
+Q1_Deep_Residual,3,40.2,0.19,37.49,0.39
+Q1_Shallow_Plain,1,37.62,,36.3,
+Q1_Shallow_Residual,1,38.97,,37.05,
+Q2_R1_Aug,3,45.55,0.22,45.53,0.2
+Q2_R2_WD5e4,1,40.13,,36.79,
+Q2_R3_Aug_WD5e4,3,45.84,0.07,45.68,0.3
